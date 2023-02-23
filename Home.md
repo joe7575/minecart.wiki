@@ -1,6 +1,6 @@
 - [Cart and Rails](https://github.com/joe7575/minecart/wiki/Cart-and-Rails)
 - [How it works](https://github.com/joe7575/minecart/wiki/How-it-works)
-- Railway buffer and recording
+- [Railway buffer and recording](https://github.com/joe7575/minecart/wiki/How-it-works)
 - Speed limit sign
 - Protection landmark
 - Chat commands
