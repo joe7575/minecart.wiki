@@ -1,0 +1,6 @@
+- Buffer store the recording
+- information on the player Heads Up Display (HUD) 
+- recording in both directions
+- minimum length of the route
+- changes in the route or speed signs
+- zombie carts
