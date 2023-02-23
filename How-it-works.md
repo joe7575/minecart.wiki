@@ -9,4 +9,4 @@ This makes it possible for many cars to drive on the routes without putting a he
 
 ### Cart Speed Calculation
 
-The speed calculation is different to the default carts. For each section, the speed is calculated once from the length, number of speed rails and slope. As a result, carts always have a constant speed in a section, or do not go through the section at all if, for example, speed rails are missing.
+The speed calculation is different to the default carts. For each section, the speed is calculated once from the length, number of power rails and slope. As a result, carts always have a constant speed in a section, or do not go through the section at all if, for example, power rails are missing.
