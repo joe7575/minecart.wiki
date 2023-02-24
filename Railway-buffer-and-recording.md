@@ -1,4 +1,4 @@
-![screenshot_20230224_174717](https://user-images.githubusercontent.com/17710938/221241467-97e4edf6-8ae9-46b2-89f0-64e39601389b.png)
+![Bildschirmfoto_2022-02-19_22-06-52](https://user-images.githubusercontent.com/17710938/221241686-19e1b0da-d616-40b3-bdb5-59089aa97e6d.png)
 
 Buffers are used to stop a minecart in a controlled manner. Buffers store the recordings of routes.
 A route is a recorded line between two buffers.
