@@ -11,3 +11,6 @@ This makes it possible for many cars to drive on the routes without putting a he
 
 The speed calculation is different to the default carts. For each section, the speed is calculated once from the length, number of power rails and slope. As a result, carts always have a constant speed in a section, or do not go through the section at all if, for example, power rails are missing.
 The maximum speed is 8 m/s. This assumes a ratio of "power rails" to "normal rails" of 1 to 4 on a flat section of route.
+The speed of the carts is mainly influenced by power rails. Brake rails are irrelevant, the cart does not brake here. 
+
+After every curve / kink, the speed for the next section of the route is newly determined, taking into account the swing of the cart. This means that a cart can roll over short rail sections without power rails.
