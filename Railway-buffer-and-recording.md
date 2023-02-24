@@ -17,4 +17,4 @@ For this you have to:
 
 Recording is not possible if the driving distance is too short (recording time under 6s). For testing purposes, you can place speed limit signs on both sides of very short routes to slow down the cart.
 
-After any change of a route (length or speed = different travel time) the recording must be repeated.
+After any change of a route (length or speed = different travel time) the recording must be repeated. Otherwise carts can disappear.
