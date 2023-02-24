@@ -1,0 +1,1 @@
+With the chat command `/mycart` a list of own cart numbers is displayed
