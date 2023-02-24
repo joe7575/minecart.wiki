@@ -4,3 +4,5 @@ With the chat command `/mycart` a list of own cart numbers is displayed.
 
 With `/mycart <number>` the position of the cart is displayed. E. g. `/mycart 2` displays the position or the cart with number 2.
 
+The command `/stopcart` returns and drops a missing cart. This is especially useful when a cart is stuck somewhere and can't be found.
+
