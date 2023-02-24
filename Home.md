@@ -2,7 +2,7 @@
 - [How it works](https://github.com/joe7575/minecart/wiki/How-it-works)
 - [Railway buffer and recording](https://github.com/joe7575/minecart/wiki/Railway-buffer-and-recording)
 - [Speed limit sign](https://github.com/joe7575/minecart/wiki/Speed-limit-sign)
-- Protection landmark
+- [Protection landmark](https://github.com/joe7575/minecart/wiki/Protection-landmark)
 - Chat commands
 - Cart terminal
 - Cart pusher
