@@ -1,1 +1,6 @@
-With the chat command `/mycart` a list of own cart numbers is displayed
+![screenshot_20230224_192837](https://user-images.githubusercontent.com/17710938/221260791-49ea0de5-e669-428a-9808-8b1f2d5e0b30.png)
+
+With the chat command `/mycart` a list of own cart numbers is displayed.
+
+With `/mycart <number>` the position of the cart is displayed. E. g. `/mycart 2` displays the position or the cart with number 2.
+
