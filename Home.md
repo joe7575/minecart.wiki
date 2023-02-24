@@ -3,8 +3,8 @@
 - [Railway buffer and recording](https://github.com/joe7575/minecart/wiki/Railway-buffer-and-recording)
 - [Speed limit sign](https://github.com/joe7575/minecart/wiki/Speed-limit-sign)
 - [Protection landmark](https://github.com/joe7575/minecart/wiki/Protection-landmark)
-- Chat commands and cart terminal
-- Cart pusher
+- [Chat commands and cart terminal](https://github.com/joe7575/minecart/wiki/Chat-commands-and-cart-terminal)
+- Automatically starting carts
 - Automation with Hopper
 - Automation with Techage chest cart and pusher
 - Automation with Techage tank cart and pump
