@@ -5,7 +5,7 @@
 - [Protection landmark](https://github.com/joe7575/minecart/wiki/Protection-landmark)
 - [Chat commands and cart terminal](https://github.com/joe7575/minecart/wiki/Chat-commands-and-cart-terminal)
 - [Automatically starting carts](https://github.com/joe7575/minecart/wiki/Automatically-starting-carts)
-- [Item transport by means of hoppers](https://github.com/joe7575/minecart/wiki/Item-transport-by-means-of-hoppers)
+- [Loading carts with the help of hoppers](https://github.com/joe7575/minecart/wiki/Item-transport-by-means-of-hoppers)
 - Item transport by means of Techage chest cart and pushers
 - Liquid transport by means of Techage tank cart and pumps
 - Item transport by means of Signs Bots
