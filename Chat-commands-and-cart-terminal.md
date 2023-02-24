@@ -13,4 +13,4 @@ The command `/stopcart` returns and drops a missing cart. This is especially use
 
 ![screenshot_20230224_194619](https://user-images.githubusercontent.com/17710938/221265778-f3cee9b7-e822-4767-9824-f17fa0299c71.png)
 
-A cart terminal displays all own carts.
+The cart terminal can be set up multiple times and in any position. It always shows the list of your own carts.
