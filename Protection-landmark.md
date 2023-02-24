@@ -10,3 +10,5 @@ So always use ballast blocks or use other protection mods to protect your tracks
 To protect your route a landmark has to be placed at least every 16 nodes/meters along the track.
 
 By clicking on a landmark block, the protected area is displayed.
+
+Players with "minecart" privileges can remove protected routes and thus work as railroad workers.
