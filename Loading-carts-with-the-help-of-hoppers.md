@@ -4,3 +4,5 @@ Minecart hoppers can be used to fill items from chests into carts and from carts
 
 - A hopper to load a cart has to be placed beside the rail
 - A hopper to unload a cart has to be placed below the rail
+
+See also: https://vimeo.com/390201539
