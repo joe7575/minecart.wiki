@@ -15,6 +15,9 @@ For this you have to:
 - to change the direction of turnouts, use the left/right buttons (the button must be pressed beforehand, the information on the display then shows the next change of direction)
 - do this in both directions
 
+See also: https://www.youtube.com/watch?v=Ql3qkMcC-_U
+
+
 Recording is not possible if the driving distance is too short (recording time under 6s). For testing purposes, you can place speed limit signs on both sides of very short routes to slow down the cart.
 
 After any change of a route (length or speed = different travel time) the recording must be repeated. Otherwise carts can disappear over time.
