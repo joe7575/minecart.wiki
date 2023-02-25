@@ -1,8 +1,11 @@
+![minecart](https://github.com/joe7575/minecart/blob/master/screenshot.png)
+
 - [Cart and Rails](https://github.com/joe7575/minecart/wiki/Cart-and-Rails)
 - [How it works](https://github.com/joe7575/minecart/wiki/How-it-works)
 - [Railway buffer and recording](https://github.com/joe7575/minecart/wiki/Railway-buffer-and-recording)
 - [Speed limit sign](https://github.com/joe7575/minecart/wiki/Speed-limit-sign)
 - [Protection landmark](https://github.com/joe7575/minecart/wiki/Protection-landmark)
+- [Ballast blocks](https://github.com/joe7575/minecart/wiki/Ballast-blocks)
 - [Chat commands and cart terminal](https://github.com/joe7575/minecart/wiki/Chat-commands-and-cart-terminal)
 - [Automatically starting carts](https://github.com/joe7575/minecart/wiki/Automatically-starting-carts)
 - [Loading carts with the help of hoppers](https://github.com/joe7575/minecart/wiki/Loading-carts-with-the-help-of-hoppers)
