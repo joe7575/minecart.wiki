@@ -6,7 +6,7 @@
 - [Chat commands and cart terminal](https://github.com/joe7575/minecart/wiki/Chat-commands-and-cart-terminal)
 - [Automatically starting carts](https://github.com/joe7575/minecart/wiki/Automatically-starting-carts)
 - [Loading carts with the help of hoppers](https://github.com/joe7575/minecart/wiki/Loading-carts-with-the-help-of-hoppers)
-- Loading Techage chest carts with the help of pushers
-- Loading Techage tank cart with the help of pumps
+- Loading chest carts with the help of pushers
+- Loading tank cart with the help of pumps
 - Loading minecarts with the help of Signs Bots
 - Moving cart with a Techage move controller
