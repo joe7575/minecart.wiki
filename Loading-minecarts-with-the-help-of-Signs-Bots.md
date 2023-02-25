@@ -8,6 +8,6 @@ To load/unload a minecart, you need:
 The sensor must be placed behind the rail, the sign on top of the rail. 
 To place the sign, remove a stationary cart if necessary.
 
-By means of the sign "add to cart", the bot takes one item stack from slot one from its own inventory, drops it into the cart, and starts the cart afterwards.
+By means of the sign "add to cart", the bot takes one item stack from slot one from its own inventory, drops it into the cart and then starts the cart again.
 
-By means of the sign "take from cart", the bot picks up one item stack from the cart, moves this stack into its own inventory at slot one, and starts the cart afterwards.
+By means of the sign "take from cart", the bot picks up one item stack from the cart, moves this stack into its own inventory at slot one and then starts the cart again.
