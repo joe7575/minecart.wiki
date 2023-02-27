@@ -10,5 +10,5 @@
 - [Automatically starting carts](https://github.com/joe7575/minecart/wiki/Automatically-starting-carts)
 - [Loading carts with the help of hoppers](https://github.com/joe7575/minecart/wiki/Loading-carts-with-the-help-of-hoppers)
 - [Loading chest carts with the help of pushers](https://github.com/joe7575/minecart/wiki/Loading-chest-carts-with-the-help-of-pushers)
-- [Loading tank cart with the help of pumps](https://github.com/joe7575/minecart/wiki/Loading-tank-cart-with-the-help-of-pumps)
+- [Loading tank carts with the help of pumps](https://github.com/joe7575/minecart/wiki/Loading-tank-carts-with-the-help-of-pumps)
 - [Loading minecarts with the help of Signs Bots](https://github.com/joe7575/minecart/wiki/Loading-minecarts-with-the-help-of-Signs-Bots)
